@@ -148,7 +148,8 @@ export RUSTUP_HOME="$MY_DATA_HOME"/rustup
 export WORKON_HOME="$MY_DATA_HOME"/virtualenvs
 
 
-export CAPACITOR_ANDROID_STUDIO_PATH=/opt/android-studio/bin/studio.sh
+#export CAPACITOR_ANDROID_STUDIO_PATH=/opt/android-studio/bin/studio.sh
+export CAPACITOR_ANDROID_STUDIO_PATH="$HOME/bin/android-studio-flatpak"
 export ANDROID_HOME=~/Android/Sdk
 export ANDROID_SDK_ROOT=~/Android/Sdk
 export PATH=$PATH:$ANDROID_SDK_ROOT/tools
