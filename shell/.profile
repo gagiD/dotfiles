@@ -146,6 +146,9 @@ export NODE_REPL_HISTORY="$MY_DATA_HOME"/node_repl_history
 export PYENV_ROOT="$MY_DATA_HOME"/pyenv
 export RUSTUP_HOME="$MY_DATA_HOME"/rustup
 export WORKON_HOME="$MY_DATA_HOME"/virtualenvs
+export WINEPREFIX="$XDG_DATA_HOME"/wine
+export OMNISHARPHOME="$XDG_CONFIG_HOME"/omnisharp
+export DOTNET_CLI_HOME="$XDG_DATA_HOME"/dotnet
 
 
 #export CAPACITOR_ANDROID_STUDIO_PATH=/opt/android-studio/bin/studio.sh
