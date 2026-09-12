@@ -14,6 +14,8 @@ return {
         "phpactor",
         -- formatting
         "prettier",
+        "oxfmt",
+        "oxlint",
         -- code spell
         -- "cspell",
       },

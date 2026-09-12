@@ -7,6 +7,8 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "diff_view_style": "split",
+  "cli_default_open_behavior": "new_window",
   "icon_theme": "Material Icon Theme",
   "theme": "Tokyo Night",
   "buffer_font_family": "FiraCode Nerd Font Mono",
@@ -30,9 +32,9 @@
   "base_keymap": "VSCode",
 
   "minimap": {
-    "show": false,
+    "show": "never",
   },
-  "show_whitespace": "trailing",
+  "show_whitespaces": "trailing",
 
   "telemetry": {
     "metrics": true,
@@ -47,7 +49,6 @@
 
   "project_panel": {
     "dock": "right",
-    "compact_folders": false,
   },
   "outline_panel": {
     "dock": "right",
@@ -83,7 +84,7 @@
     },
   },
   "edit_predictions": {
-    "provider": "copilot",
+    "provider": "zed",
   },
   "agent": {
     "tool_permissions": {
