@@ -14,3 +14,5 @@ vim.opt.spell = false
 vim.opt.wrap = true
 
 vim.g.root_spec = { ".git", "lsp", { ".git", "lua" }, "cwd" }
+
+vim.opt.wildignore:append({ "*/obj/*", "*/bin/*" })

@@ -17,7 +17,6 @@
   //
   "window.zoomLevel": 1,
   "window.menuBarVisibility": "compact",
-  "workbench.colorTheme": "Dark Modern",
   "workbench.iconTheme": "material-icon-theme",
   "workbench.activityBar.location": "top",
   "workbench.sideBar.location": "right",
@@ -59,7 +58,7 @@
     "**/build/**": true,
     "**/.next/**": true,
     "**/venv/**": true,
-    "**/.venv/**": true
+    "**/.venv/**": true,
   },
   "search.followSymlinks": false,
   //
@@ -207,7 +206,7 @@
   ],
   //
   "[typescript]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode"
+    "editor.defaultFormatter": "oxc.oxc-vscode",
   },
   "[jsonc]": {
     "editor.defaultFormatter": "vscode.json-language-features",
@@ -219,8 +218,8 @@
   "csharp.debug.terminateChildProcesses": true,
   "csharp.debug.hotReloadOnSave": false,
   "dotnet.preferVisualStudioCodeFileSystemWatcher": true,
-  "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "fullSolution",
-  "dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "fullSolution",
+  "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "openFiles",
+  "dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "openFiles",
   "dotnet.formatting.organizeImportsOnFormat": true,
   //
   "git.blame.statusBarItem.enabled": true,
@@ -239,7 +238,11 @@
   "hexeditor.defaultEndianness": "little",
   "hexeditor.inspectorType": "aside",
   //
+  "dev.containers.dockerPath": "podman",
   "containers.containerClient": "com.microsoft.visualstudio.containers.podman",
   "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.podmancompose",
+  "yaml.disableSchemaDetection": [],
+  "playwright.reuseBrowser": false,
+  "docker.extension.enableComposeLanguageServer": false,
   //
 }

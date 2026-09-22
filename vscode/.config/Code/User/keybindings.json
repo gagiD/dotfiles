@@ -63,6 +63,11 @@
   //   "command": "editor.action.revealDefinition",
   //   "when": "vim.mode == 'Normal' && editorHasDefinitionProvider && editorTextFocus && !isEmbeddedEditor"
   // },
+  // {
+  //   "key": "g i",
+  //   "command": "editor.action.goToImplementation",
+  //   "when": "vim.mode == 'Normal' && editorHasDefinitionProvider && editorTextFocus && !isEmbeddedEditor"
+  // },
   {
     "key": "] d",
     "command": "editor.action.marker.next",
@@ -73,7 +78,7 @@
     "command": "editor.action.marker.prev",
     "when": "editorFocus && vim.mode == 'Normal'"
   },
-{
+  {
     "key": "] e",
     "command": "editor.action.marker.next",
     "when": "editorFocus && vim.mode == 'Normal'"
