@@ -9,7 +9,6 @@
   "editor.suggestSelection": "first",
   "editor.suggest.insertMode": "replace",
   "editor.suggest.localityBonus": true,
-  "editor.minimap.enabled": false,
   "editor.suggest.preview": true,
   "editor.renderWhitespace": "trailing",
   "editor.acceptSuggestionOnCommitCharacter": false, // dumbass autocompletes on space!!!!
@@ -244,5 +243,14 @@
   "yaml.disableSchemaDetection": [],
   "playwright.reuseBrowser": false,
   "docker.extension.enableComposeLanguageServer": false,
+  "cSpell.showInRuler": false,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.enabled": false,
+  "dotnetAcquisitionExtension.existingDotnetPath": [
+    {
+      "extensionId": "ms-dotnettools.csharp",
+      "path": "/home/gagi/.local/share/dotnetup/dotnet/dotnet"
+    }
+  ],
   //
 }

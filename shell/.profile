@@ -1,7 +1,7 @@
 #!/bin/sh
 # Profile file. Runs on login.
 
-export PATH="${PATH}:/home/gagi/bin:/home/gagi/.gem/ruby/2.7.0/bin:/usr/lib/jvm/default/bin:/home/gagi/.yarn/bin:/home/gagi/.local/bin:/home/gagi/.dotnet/tools:/home/gagi/.local/share/go/bin:/home/gagi/.local/share/cargo/bin:/home/gagi/.local/share/dotnet/.dotnet/tools"
+export PATH="${PATH}:/home/gagi/bin:/usr/lib/jvm/default/bin:/home/gagi/.local/bin:/home/gagi/.local/share/go/bin:/home/gagi/.local/share/cargo/bin"
 
 export EDITOR="emacs -nw"
 export TERMINAL="konsole"
@@ -165,6 +165,9 @@ export PATH=$PATH:$ANDROID_SDK_ROOT/build-tools         # apksigner, zipalign
 export DOTNET_CLI_TELEMETRY_OPTOUT=1
 
 export MSBUILDDISABLENODEREUSE=1
+
+eval "$('/home/gagi/bin/dotnetup' env script)"
+
 
 export FZF_DEFAULT_COMMAND="fd . $HOME"
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
