@@ -120,7 +120,7 @@ export MY_STATE_HOME="$HOME/.local/state"
 # node version setup
 export NVM_DIR="$MY_DATA_HOME/nvm"
 if command -v fnm &> /dev/null; then
-    eval "$(fnm env --use-on-cd)"
+    eval "$(fnm env --use-on-cd --resolve-engines=false)"
 else
     if [ -f /usr/share/nvm/init-nvm.sh ]; then
         source /usr/share/nvm/init-nvm.sh
