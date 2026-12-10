@@ -1,0 +1,9 @@
+[[pre-start]]
+copy-ignored = "wt step copy-ignored"
+
+[[pre-start]]
+submodules = """
+if [ -f .gitmodules ]; then
+  git submodule update --init --recursive
+fi
+"""

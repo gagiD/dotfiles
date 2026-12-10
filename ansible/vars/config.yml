@@ -9,3 +9,4 @@ stow:
   #- xdg
   - vscode
   - zed
+  - worktrunk
