@@ -263,5 +263,6 @@
     "https://spec.openapis.org/": true,
     "https://www.schemastore.org/": true
   },
+  "git.blame.editorDecoration.enabled": true,
   //
 }
