@@ -84,6 +84,12 @@ alias gdct='git describe --tags $(git rev-list --tags --max-count=1)'
 alias gwch='git whatchanged -p --abbrev-commit --pretty=medium'
 alias gclean='git branch -d $(git branch --merged=master | grep -v master) && git fetch --prune'
 
+alias wtl='wt list'
+alias wts='wt switch'
+alias wtsc='wt switch -c'
+alias wtr='wt remove'
+alias wtrD='wt remove -D '
+
 alias nipl='npm install --package-lock-only'
 
 alias sc='systemctl'
